@@ -23,60 +23,66 @@
 
 <br>
 
-<table align="center" width="100%">
-<tr>
-<td align="center">
+---
 
-### <span style="color:#FF3B3B">About</span>
+<div align="center">
 
-I build whatever idea comes to mind — Magisk modules, custom kernels, and frame-rate optimization for gaming.
+### <span style="color:#FF3B3B">✦ About ✦</span>
+
+I build whatever idea comes to mind — **Magisk modules**, **custom kernels**, and **frame-rate optimization** for gaming.
+
+<br>
 
 <img src="https://img.shields.io/badge/Magisk-1A1A2E?style=for-the-badge&logo=android&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/Kernel-1A1A2E?style=for-the-badge&logo=linux&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/FPS%20Tuning-1A1A2E?style=for-the-badge&logo=googleplay&logoColor=9D8CFF" />
 
-</td>
-</tr>
-</table>
+</div>
 
 <br>
 
-<table align="center" width="100%">
-<tr>
-<td align="center">
+---
 
-### <span style="color:#9D8CFF">@uusergram</span>
+<div align="center">
+
+### <span style="color:#9D8CFF">✦ @uusergram ✦</span>
+
+<br>
 
 <img src="https://img.shields.io/badge/Python-1A1A2E?style=for-the-badge&logo=python&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/Bash-1A1A2E?style=for-the-badge&logo=gnubash&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/Linux-1A1A2E?style=for-the-badge&logo=linux&logoColor=9D8CFF" />
+
 <br>
+
 <img src="https://img.shields.io/badge/JavaScript-1A1A2E?style=for-the-badge&logo=javascript&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/HTML5-1A1A2E?style=for-the-badge&logo=html5&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/CSS3-1A1A2E?style=for-the-badge&logo=css3&logoColor=9D8CFF" />
+
 <br>
+
 <img src="https://img.shields.io/badge/Git-1A1A2E?style=for-the-badge&logo=git&logoColor=9D8CFF" />
 <img src="https://img.shields.io/badge/VS_Code-1A1A2E?style=for-the-badge&logo=visualstudiocode&logoColor=9D8CFF" />
 
-</td>
-</tr>
-</table>
+</div>
 
 <br>
 
-<table align="center" width="100%">
-<tr>
-<td align="center">
+---
 
-### <span style="color:#FF3B3B">Alex projects</span>
+<div align="center">
+
+### <span style="color:#FF3B3B">✦ Alex Projects ✦</span>
+
+<br>
 
 <img src="https://img.shields.io/badge/Building%20Magisk%20modules%20%26%20kernel%20tweaks-1A1A2E?style=for-the-badge&logoColor=9D8CFF" />
 
-</td>
-</tr>
-</table>
+</div>
 
 <br>
+
+---
 
 <div align="center">
 
@@ -84,6 +90,6 @@ I build whatever idea comes to mind — Magisk modules, custom kernels, and fram
 
 <br><br>
 
-<sub>Thanks for stopping by.</sub>
+<sub>_Thanks for stopping by._ 🕊️</sub>
 
 </div>
